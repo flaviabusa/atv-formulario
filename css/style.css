@@ -1,0 +1,139 @@
+*{
+    margin: 0;
+    padding: 0;
+    border: none;
+    list-style: none;
+    box-sizing: border-box;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    text-decoration: none;
+}
+main section{
+    display: none;
+}
+
+main section.pag1{
+    display: block;
+}
+section.pag1{
+    text-align: center;
+    margin: 10%;
+    margin-bottom: 20px;
+    background-color: rgb(224, 251, 255);
+    padding: 20px;
+    border-radius: 20px;
+    border: 0.5px solid rgb(148, 186, 192);
+}
+
+section.pag1 h1{
+    font-size: 2rem;
+    font-weight: bolder;
+    margin-bottom: 10px;
+    color: rgb(7, 74, 85)
+}
+
+section.pag1 p{
+    color: rgb(81, 92, 94);
+    margin-bottom: 30px;
+}
+
+section.pag1 form input{
+    padding: 10px;
+    border-radius: 10px;
+}
+
+section.pag1 form button{
+    padding: 10px;
+    border-radius: 10px;
+    color: aliceblue;
+    background-color:  rgb(7, 74, 85);
+}
+
+section.pag2{
+    text-align: center;
+    margin: 10%;
+    margin-bottom: 20px;
+    background-color: rgb(224, 251, 255);
+    padding: 20px;
+    border-radius: 20px;
+    border: 0.5px solid rgb(148, 186, 192);
+}
+
+section.pag2 h1{
+    font-size: 2rem;
+    font-weight: bolder;
+    margin-bottom: 10px;
+    color: rgb(7, 74, 85);
+}
+
+section.pag2 p{
+    color: rgb(81, 92, 94);
+    margin-bottom: 30px;
+}
+
+section.pag2 form button{
+    padding: 10px;
+    border-radius: 10px;
+    color: aliceblue;
+    background-color:  rgb(7, 74, 85);
+}
+
+section.pag3{
+    text-align: center;
+    margin: 10%;
+    margin-bottom: 20px;
+    background-color: rgb(224, 251, 255);
+    padding: 20px;
+    border-radius: 20px;
+    border: 0.5px solid rgb(148, 186, 192);
+}
+
+section.pag3 h1{
+    font-size: 2rem;
+    font-weight: bolder;
+    margin-bottom: 10px;
+    color: rgb(7, 74, 85);
+}
+
+section.pag3 p{
+    color: rgb(81, 92, 94);
+    margin-bottom: 30px;
+}
+
+section.pag3 form button{
+    padding: 10px;
+    border-radius: 10px;
+    color: aliceblue;
+    background-color:  rgb(7, 74, 85);
+}
+
+section.pag4{
+    text-align: center;
+    margin: 10%;
+    margin-bottom: 20px;
+    background-color: rgb(224, 251, 255);
+    padding: 20px;
+    border-radius: 20px;
+    border: 0.5px solid rgb(148, 186, 192);
+}
+
+section.pag4 h1{
+    font-size: 2rem;
+    font-weight: bolder;
+    margin-bottom: 10px;
+    color: rgb(7, 74, 85);
+}
+
+section.pag4 p{
+    color: rgb(81, 92, 94);
+    margin-bottom: 30px;
+}
+
+section.pag4 button{
+    padding: 10px;
+    border-radius: 10px;
+    color: aliceblue;
+    background-color:  rgb(7, 74, 85);
+}
+
+
+
